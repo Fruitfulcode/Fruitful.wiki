@@ -1,5 +1,3 @@
-###<p align="center"></p>###
-
 ### ___<p align="center">“Fruitful ” WordPress Theme Documentation by “Fruitful Code” v1.0</p>___ ###
 
 ***
