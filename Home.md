@@ -8,7 +8,7 @@
 **By: Fruitful code**<br>
 **Email: mail@fruitfulcode.com**<br>
 
-Thank you for using Zoner Lite theme. If you have any questions that are beyond the scope of this help file, please feel free to email us. Thanks!
+Thank you for using Fruitful theme. If you have any questions that are beyond the scope of this help file, please feel free to email us. Thanks!
 
 ###Installing Theme###
 
@@ -18,4 +18,7 @@ Thank you for using Zoner Lite theme. If you have any questions that are beyond 
 Upload the non-zipped theme folder into the /wp-content/themes/ folder on your server.
    2. **Upload Through WordPress** <br>
 Navigate to Appearance > Add New Themes > Install Themes
-   3. Type “Fruitful” in search field 
+   3. Type “Fruitful” in search field <br>
+![How to install theme](https://github.com/Fruitfulcode/Fruitful/blob/documentation/howto-install-theme.png)
+   4. Once the theme is uploaded, you need to activate it. <br>
+Navigate to Appearance > Themes and activate the theme.
