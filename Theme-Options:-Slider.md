@@ -11,7 +11,7 @@
 
 ### Display slider on home page ###
 
-   1. Edit home page
+   1. Edit your page
    2. Choose slider settings: Disable slider, Full width slider, Boxed slider
    3. Don't forget to remove [fruitful_slider] or [slider] shortcode from previous theme version.
 
