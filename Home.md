@@ -23,4 +23,4 @@ Navigate to Appearance > Themes and activate the theme.
 
 
 #### Check out our tutorial on how to set up Fruitful theme:<br>
-<a href="https://www.youtube.com/watch?v=9p1ZJaUbZPg"><img src="https://github.com/Fruitfulcode/Fruitful/blob/documentation/setting-up-theme.png" alt=""/></a>
+<a href="https://www.youtube.com/watch?v=9p1ZJaUbZPg" target="_blank"><img src="https://github.com/Fruitfulcode/Fruitful/blob/documentation/setting-up-theme.png" alt=""/></a>
