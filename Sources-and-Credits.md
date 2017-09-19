@@ -1,7 +1,7 @@
 <ul>
             <li>Underscores starter theme - <a href="http://underscores.me/">http://underscores.me/</a></li>
 	    <li>Skeleton responsive grid – <a href="http://www.getskeleton.com/">http://getskeleton.com/</a></li>
-	    <li>Nivo Slider jQuery - <a href="http://dev7studios.com/plugins/nivo-slider/">http://dev7studios.com/plugins/nivo-slider/</a></li>
+	    <li>Nivo Slider jQuery - <a href="https://github.com/Codeinwp/Nivo-Slider-jQuery/">https://github.com/Codeinwp/Nivo-Slider-jQuery</a></li>
 	    <li>Flex Slider - <a href="https://github.com/woocommerce/FlexSlider">https://github.com/woocommerce/FlexSlider</a></li>
             <li>Html5shiv - <a href="https://github.com/afarkas/html5shiv/">https://github.com/afarkas/html5shiv</a></li>
             <li>Fancybox - <a href="http://fancybox.net/" target="_blank">http://fancybox.net/</a></li>
