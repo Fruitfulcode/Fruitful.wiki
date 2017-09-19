@@ -1,5 +1,6 @@
-If you want to get demo content pages like on <a href="http://themes.fruitfulcode.com/fruitful/">demo website</a>
-   1. Install plugin <a href="https://wordpress.org/plugins/wordpress-importer/">WordPress Importer</a>
-   2. Visit Tools -> Import in the WordPress dashboard, select <a href="https://themes.fruitfulcode.com/fruitful/dummy_data.xml.zip">dummy_data.xml</a>
-   3. Push "Upload file and import" button
-   4. Don't forget extract dummy_data.xml from zip archive
+If you would like to get demo content pages as on the <a href="http://fruitful.fruitfulcode.com/">demo website</a>, please follow the instructions:
+
+   1. Navigate to **Tools > Import**.
+   2. Click on <a href="https://wordpress.org/plugins/wordpress-importer/">WordPress Importer</a> and install the plugin. After the installation, click **Activate plugin & Run importer**.
+   3. Click **Browse** and upload the file fruitful_dummy_data.xml from demo-content folder.
+   4. Check **Download and import file attachments** to import media files, and click **Submit**.
